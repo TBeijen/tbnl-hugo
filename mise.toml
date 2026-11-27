@@ -1,0 +1,6 @@
+[tools]
+hugo = "0.62.2"
+
+[tasks.serve]
+description = "Serve the blog locally, including drafts and future posts"
+run = "hugo server -w --buildFuture --buildDrafts --bind=0.0.0.0 ./"
