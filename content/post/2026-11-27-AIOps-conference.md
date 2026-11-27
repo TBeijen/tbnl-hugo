@@ -8,8 +8,8 @@ categories:
 tags:
   - Conference
   - AI
-description: Some take-aways of the conference "AI Transforms the Workforce" that took place on 2026 November 26 in Hoofddorp
-thumbnail: 
+description: Some takeaways of the conference "AI Transforms the Workforce" that took place on 2026 November 26 in Hoofddorp
+thumbnail: img/ai-transforms.jpg
 
 ---
 
@@ -22,6 +22,8 @@ Just 4 talks and a panel session, leaving plenty of room for 'the hallway track'
 The focus on putting AI to work inside organizations and the speaker roster promised plenty of depth, and the event did not disappoint.
 
 Note: My bias is towards security, digital autonomy, platform engineering and Team Topologies. So that certainly shapes the things I picked up from the talks and the way I interpret them.
+
+{{< figure src="/img/ai-transforms.jpg" title="What do you see? Beautiful scenery? A lonely wanderer? A noisy digital highway? (source: Event site)" >}}
 
 ## Jan Saas, GLBNXT
 
@@ -144,7 +146,7 @@ Training and awareness are important.
 
 ## Takeaways
 
-This was a great event. AI community can be anything from "solo entrepreneurs vibe coding apps while walking their dog"[^footnote_vide_coders] to "large organizations struggling to not see their data end up on the internet". And the maturity of the content definitely made it suitable for the latter. Not ignoring the former by the way.
+This was a great event. AI community can be anything from "solo entrepreneurs vibe coding apps while walking their dog"[^footnote_vide_coders] to "large organizations struggling to not see their data end up on the internet". And the maturity of the content definitely made it suitable for the latter.
 
 As concluded in the hallway track: Some things sound different but are not that new. Data warehouses and data lakes (or swamps) become "context engineering". Evals are automated tests, just slightly different. Fear-mongering was a cybersecurity marketing strategy well before AI.
 
@@ -152,4 +154,4 @@ A day well spent. Till the next one!
 
 [^footnote_soup_nazi]: Yes, that's [a reference](https://www.youtube.com/watch?v=1jSTiKHOFEI).
 [^footnote_call_center]: That's the good way of customer service. Of course there's the dreaded [virtual assistant](https://www.genesys.com/capabilities/virtual-agents) as well.
-[^footnote_vide_coders]: Don't get me wrong. It _is_ impressive. But the agility and risk-tolerance of small/solo orgs is usually entirely different than large orgs.
+[^footnote_vide_coders]: Don't get me wrong. It _is_ impressive. But the agility and risk tolerance of small/solo orgs are usually entirely different from those of large orgs.
