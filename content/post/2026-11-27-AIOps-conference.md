@@ -69,7 +69,7 @@ Forward Deployed Engineers: Does not scale. One rather should focus on enabling 
 
 Financial decisions: "Was the 10k token spent worth it?" Sometimes it is, sometimes it isn't. Team lead can make the judgment call. Central finance department can not.
 
-This last point remembered me of a talk I saw back at [FastFlowConf 2025](https://www.fastflowconf.com/ffc-nl-2025): ["Team Topologies is not enough; you need a management model to match!"](https://www.youtube.com/watch?v=9XpwxsfEdFg). If budgeting is a yearly ritual that takes a month, that has an effect on agility and autonomy. Unlocking the potential of AI effectively is taking team autonomy to the next level.
+This last point reminded me of a talk I saw back at [FastFlowConf 2025](https://www.fastflowconf.com/ffc-nl-2025): ["Team Topologies is not enough; you need a management model to match!"](https://www.youtube.com/watch?v=9XpwxsfEdFg). If budgeting is a yearly ritual that takes a month, that has an effect on agility and autonomy. Unlocking the potential of AI effectively is taking team autonomy to the next level.
 
 Illustrating the mindset shift is ['FAAFO'](https://itrevolution.com/articles/the-value-of-vibe-coding-or-the-good-faafo/) (Fast, Ambition, Autonomy, Fun, Options).
 
@@ -105,13 +105,13 @@ Mentioned in the talk as well:
 
 The "Screw you Europeans. No fable for you!"[^footnote_soup_nazi] scenario. Could be geopolitical, could be scarcity. Now what?
 
-Canary tokens. I've seen that mentioned elsewhere as well. Very effective way to detect compromised systems.
+Canary tokens. I've come across those before. A very effective way to detect compromised systems.
 
 Asked about IAM in this era of agentic workloads: That's a whole topic in itself, not fitting in a half hour talk. Complex, how does one define Agent X acting on behalf of Agent Y acting on behalf of user A? Whatever the implementation, the basics still go a long way: least privilege, short-lived credentials, and activity monitoring.
 
 ## Sara van de Moosdijk, AWS
 
-A talk about picking the right model. Or, via fine-tuning, create it yourself.
+A talk about picking the right model. Or adapt one yourself through fine-tuning.
 
 On that last option: You probably don't need fine-tuning models. Do prompt engineering, context engineering and RAG first.
 
@@ -125,7 +125,7 @@ That ties back to GLBNXT's talk. Owning the model may be feasible for many workf
 
 Some interesting mentions:
 
-* [Catastrophic forgetting](https://en.wikipedia.org/wiki/Catastrophic_interference). As described by Wikipedia: "The tendency of an artificial neural network to abruptly and drastically forget previously learned information upon learning new information". Interesting: Fine-tuning on top of Nova using Bedrock gives access to the underlying training data, which helps mitigating this effect.
+* [Catastrophic forgetting](https://en.wikipedia.org/wiki/Catastrophic_interference). As described by Wikipedia: "The tendency of an artificial neural network to abruptly and drastically forget previously learned information upon learning new information". Interesting: Fine-tuning on top of Nova using Bedrock gives access to the underlying training data, which helps mitigate this effect.
 * In the context of evaluation: Always favor determinism over 'llm as a judge'. I couldn't agree more.
 
 Also use cases of custom models were illustrated, including [Genesys](https://www.genesys.com/), where AI listens in on real conversations and pulls relevant data in real time for the operator to use[^footnote_call_center].
