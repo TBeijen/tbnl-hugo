@@ -107,7 +107,7 @@ Mentioned in the talk as well:
 
 The "Screw you Europeans. No fable for you!"[^footnote_soup_nazi] scenario. Could be geopolitical, could be scarcity. Now what?
 
-Canary tokens. I've come across those before. A very effective way to detect compromised systems.
+Canary tokens. A very effective way to detect compromised systems.
 
 Asked about IAM in this era of agentic workloads: That's a whole topic in itself, not fitting in a half hour talk. Complex, how does one define Agent X acting on behalf of Agent Y acting on behalf of user A? Whatever the implementation, the basics still go a long way: least privilege, short-lived credentials, and activity monitoring.
 
@@ -148,7 +148,7 @@ Training and awareness are important.
 
 This was a great event. AI community can be anything from "solo entrepreneurs vibe coding apps while walking their dog"[^footnote_vide_coders] to "large organizations struggling to not see their data end up on the internet". And the maturity of the content definitely made it suitable for the latter.
 
-As concluded in the hallway track: Some things sound different but are not that new. Data warehouses and data lakes (or swamps) become "context engineering". Evals are automated tests, just slightly different. Fear-mongering was a cybersecurity marketing strategy well before AI.
+As concluded in the hallway track: Some things sound different but are not entirely new. Data warehouses and data lakes (or swamps) become "context engineering". Evals are automated tests, just slightly different. Fear-mongering was a cybersecurity marketing strategy well before AI.
 
 A day well spent. Till the next one!
 
