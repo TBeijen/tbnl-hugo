@@ -8,6 +8,7 @@ categories:
 tags:
   - Conference
   - AI
+  - AIOps Community
 description: Some takeaways of the conference "AI Transforms the Workforce" that took place on 2026 November 26 in Hoofddorp
 thumbnail: img/ai-transforms.jpg
 
