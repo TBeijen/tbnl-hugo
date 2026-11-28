@@ -149,6 +149,8 @@ Training and awareness are important.
 
 This was a great event. AI community can be anything from "solo entrepreneurs vibe coding apps while walking their dog"[^footnote_vide_coders] to "large organizations struggling to not see their data end up on the internet". And the maturity of the content definitely made it suitable for the latter.
 
+It was interesting to see the same themes come up across several talks: model independence, digital and team autonomy, security, and strong foundations.
+
 As concluded in the hallway track: Some things sound different but are not entirely new. Data warehouses and data lakes (or swamps) become "context engineering". Evals are automated tests, just slightly different. Fear-mongering was a cybersecurity marketing strategy well before AI.
 
 A day well spent. Till the next one!
